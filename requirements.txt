@@ -1,1 +1,4 @@
-numpy\npandas\nstreamlit\nplotly\n
+numpy
+pandas
+streamlit
+plotly
